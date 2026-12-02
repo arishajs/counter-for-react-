@@ -1,0 +1,138 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.main-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2,
+    #a18cd1
+  );
+  padding: 20px;
+}
+
+.counter-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 45px 30px;
+  text-align: center;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
+}
+
+.counter-card:hover {
+  transform: translateY(-5px);
+}
+
+.icon {
+  font-size: 35px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: #e5ddff;
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+h1 {
+  color: white;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #eee8ff;
+  font-size: 14px;
+}
+
+.count-box {
+  margin: 35px 0;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.count-box span {
+  font-size: 75px;
+  font-weight: 800;
+  color: white;
+  transition: 0.2s;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  width: 65px;
+  height: 60px;
+  border: none;
+  border-radius: 16px;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+  transform: scale(0.92);
+}
+
+.decrease {
+  background: #ff6b81;
+  color: white;
+}
+
+.reset {
+  background: white;
+  color: #764ba2;
+}
+
+.increase {
+  background: #45d6a5;
+  color: white;
+}
+
+.footer-text {
+  color: #eee8ff;
+  font-size: 12px;
+  margin-top: 35px;
+}
+
+@media (max-width: 480px) {
+  .counter-card {
+    padding: 35px 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
